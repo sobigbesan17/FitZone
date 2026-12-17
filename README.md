@@ -73,6 +73,8 @@ Key screens include:
 
 ## Project structure
 
+All Python modules are stored in the project root directory. The application launches through `gym_run_page.py`, which acts as the main application entry point.
+
 ```text
 FitZone/
 │
@@ -139,8 +141,6 @@ FitZone/
     └── password_reset_email.txt
 ```
 
-> Some modules remain top-level in `FitZone/` by design: they use Tkinter callbacks and shared imports that allow the application to start from a single entry point.
-
 ## Requirements
 
 - Windows 10 or later
@@ -151,20 +151,22 @@ FitZone/
 
 1. Download or clone the repository.
 2. Open a terminal in the repository root.
-3. Create and activate a virtual environment:
+3. Create a virtual environment:
 
 ```powershell
-# Activate the virtual environment
+python -m venv .venv
+```
+
+4. Activate the virtual environment:
+
+```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-4. Install the dependencies:
+5. Upgrade pip and install the dependencies:
 
 ```powershell
-# Upgrade pip
 python -m pip install --upgrade pip
-
-# Install project dependencies
 python -m pip install -r requirements.txt
 ```
 
