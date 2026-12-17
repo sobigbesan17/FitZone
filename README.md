@@ -53,10 +53,10 @@ Key screens include:
 
 ### Data and reporting
 
-- Store application data in SQLite
-- Automatically create the database and sample records at startup
-- Generate charts with Matplotlib and SciPy
-- Export/import support data through CSV files
+- Store application data using an SQLite database
+- Automatically initialise database tables and sample records at startup
+- Generate BMI visualisation reports using Matplotlib and SciPy
+- Maintain CSV datasets for meals, workouts, and exercises
 
 ## Technology
 
