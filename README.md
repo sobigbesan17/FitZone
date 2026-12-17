@@ -154,15 +154,18 @@ FitZone/
 3. Create and activate a virtual environment:
 
 ```powershell
-python -m venv .venv
-source .venv/bin/activate
+# Activate the virtual environment
+.venv\Scripts\Activate.ps1
 ```
 
 4. Install the dependencies:
 
 ```powershell
+# Upgrade pip
 python -m pip install --upgrade pip
-python -m pip install -r /workspaces/requirements.txt
+
+# Install project dependencies
+python -m pip install -r requirements.txt
 ```
 
 ## Run the application
