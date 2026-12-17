@@ -74,7 +74,6 @@ Key screens include:
 ## Project structure
 
 ```text
-
 FitZone/
 │
 ├── README.md
@@ -83,67 +82,49 @@ FitZone/
 ├── dependency_scan.py
 │
 ├── gym_run_page.py
-│
-├── Authentication/
-│   ├── gym_login.py
-│   ├── gym_account_verification.py
-│   ├── gym_captcha_verification.py
-│   ├── gym_email_verification.py
-│   ├── gym_forgot_password.py
-│   └── gym_set_new_password.py
-│
-├── Registration/
-│   ├── gym_features_registration_page.py
-│   ├── gym_user_details_registration_page.py
-│   ├── gym_membership_duration_registration_page.py
-│   ├── gym_membership_package_registration_page.py
-│   ├── gym_payment_registration_page.py
-│   └── gym_registration_success_page.py
-│
-├── Pages/
-│   ├── gym_home_page.py
-│   ├── gym_fitness_dashboard_page.py
-│   ├── gym_select_your_gym_page.py
-│   ├── gym_workouts_page.py
-│   ├── gym_meal_page.py
-│   ├── gym_reviews_page.py
-│   ├── gym_view_the_gym_team.py
-│   ├── gym_calculate_bmi_page.py
-│   ├── gym_bmi_visualisation_report_page.py
-│   ├── gym_booking_class_page.py
-│   ├── gym_class_reservations_page.py
-│   ├── gym_modify_classes_page.py
-│   ├── gym_view_member_class_schedule_page.py
-│   ├── gym_view_member_class_clashes_page.py
-│   └── gym_user_update_profile_page.py
-│
-├── Algorithms/
-│   ├── gym_meal_recommendation_algorithm.py
-│   ├── gym_workout_recommendation_algorithm.py
-│   ├── gym_personalised_meal_planner.py
-│   └── gym_personalised_workout_planner.py
-│
-├── Core/
-│   ├── gym_page_base.py
-│   ├── gym_function_bank.py
-│   ├── gym_header.py
-│   ├── gym_footer.py
-│   ├── gym_font.py
-│   ├── gym_user_dropdown_menu.py
-│   ├── gym_setup_database.py
-│   └── gym_setup_sample_data.py
+├── gym_account_verification.py
+├── gym_bmi_visualisation_report_page.py
+├── gym_booking_class_page.py
+├── gym_calculate_bmi_page.py
+├── gym_captcha_verification.py
+├── gym_class_reservations_page.py
+├── gym_email_verification.py
+├── gym_features_registration_page.py
+├── gym_fitness_dashboard_page.py
+├── gym_font.py
+├── gym_footer.py
+├── gym_forgot_password.py
+├── gym_function_bank.py
+├── gym_header.py
+├── gym_home_page.py
+├── gym_login.py
+├── gym_meal_page.py
+├── gym_meal_recommendation_algorithm.py
+├── gym_membership_duration_registration_page.py
+├── gym_membership_package_registration_page.py
+├── gym_modify_classes_page.py
+├── gym_page_base.py
+├── gym_payment_registration_page.py
+├── gym_personalised_meal_planner.py
+├── gym_personalised_workout_planner.py
+├── gym_registration_success_page.py
+├── gym_reviews_page.py
+├── gym_select_your_gym_page.py
+├── gym_set_new_password.py
+├── gym_setup_database.py
+├── gym_setup_sample_data.py
+├── gym_user_details_registration_page.py
+├── gym_user_dropdown_menu.py
+├── gym_user_update_profile_page.py
+├── gym_view_member_class_clashes_page.py
+├── gym_view_member_class_schedule_page.py
+├── gym_view_the_gym_team.py
+├── gym_workout_recommendation_algorithm.py
+├── gym_workouts_page.py
 │
 ├── assets/
 │   ├── images/
-│   │   ├── Avatar.png
-│   │   ├── FitZone_Logo_Black.png
-│   │   ├── Fitzone_Logo.png
-│   │   ├── Placeholder.png
-│   │   └── fitzone-preview.png
-│   │
 │   └── fonts/
-│       ├── Akt-VariableFont_wght.ttf
-│       └── BebasNeue-Regular.ttf
 │
 ├── data/
 │   ├── exercises_data.csv
@@ -156,7 +137,6 @@ FitZone/
     ├── gym_leaving_class.txt
     ├── home_page_description.txt
     └── password_reset_email.txt
-
 ```
 
 > Some modules remain top-level in `FitZone/` by design: they use Tkinter callbacks and shared imports that allow the application to start from a single entry point.
