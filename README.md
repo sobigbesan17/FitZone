@@ -194,4 +194,4 @@ Delete `FitZone.db` only if you want to reset all accounts and application data.
 - Launch the app from the repository root or directly from the `FitZone` directory.
 - Keep image, font, CSV, database, and text resources beside or below their configured paths.
 - Do not commit virtual environments or generated Python cache folders.
-- A password reset email can require valid SMTP credentials in `gym_email_verification.py`.
+- Password reset emails require valid SMTP configuration. The application reads the sender's email password from the FITZONE_EMAIL_PASSWORD environment variable.
