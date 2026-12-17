@@ -13,7 +13,7 @@
   <img src="assets/images/fitzone-preview.png" alt="FitZone application preview" width="900">
 </p>
 
-The application opens as a polished 1200 × 800 desktop interface with a responsive navigation menu, gym-selection flow, member dashboard, and dedicated pages for the core features.
+The application opens with a 1200 × 800 home screen and provides a Tkinter-based desktop interface with navigation, gym selection, a member dashboard, and dedicated pages for its main features.
 
 Key screens include:
 
