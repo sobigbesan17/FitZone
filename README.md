@@ -10,7 +10,7 @@
 ## Preview
 
 <p align="center">
-  <img src="FitZone-main/FitZone/assets/images/fitzone-preview.png" alt="FitZone application preview" width="900">
+  <img src="assets/images/fitzone-preview.png" alt="FitZone application preview" width="900">
 </p>
 
 The application opens as a polished 1200 × 800 desktop interface with a responsive navigation menu, gym-selection flow, member dashboard, and dedicated pages for the core features.
@@ -74,22 +74,21 @@ Key screens include:
 ## Project structure
 
 ```text
-FitZone-main/
+FitZone/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-└── FitZone/
-    ├── gym_run_page.py          # Application entry point
-    ├── gym_*_page.py            # Tkinter page modules
-    ├── gym_*_algorithm.py       # Recommendation algorithms
-    ├── gym_setup_database.py    # SQLite schema
-    ├── gym_setup_sample_data.py # Initial and sample data
-    ├── FitZone.db               # SQLite database
-    ├── assets/
-    │   ├── images/              # Logos and interface images
-    │   └── fonts/               # Application fonts
-    ├── data/                    # CSV datasets
-    └── docs/                    # Project documentation and email templates
+├── gym_run_page.py          # Application entry point
+├── gym_*_page.py            # Tkinter page modules
+├── gym_*_algorithm.py       # Recommendation algorithms
+├── gym_setup_database.py    # SQLite schema
+├── gym_setup_sample_data.py # Initial and sample data
+├── FitZone.db               # SQLite database
+├── assets/
+│   ├── images/              # Logos and interface images
+│   └── fonts/               # Application fonts
+├── data/                    # CSV datasets
+└── docs/                    # Project documentation and email templates
 ```
 
 > Some modules remain top-level in `FitZone/` by design: they use Tkinter callbacks and shared imports that allow the application to start from a single entry point.
@@ -115,7 +114,7 @@ source .venv/bin/activate
 
 ```powershell
 python -m pip install --upgrade pip
-python -m pip install -r /workspaces/FitZone/FitZone-main/requirements.txt
+python -m pip install -r /workspaces/requirements.txt
 ```
 
 ## Run the application
@@ -123,7 +122,7 @@ python -m pip install -r /workspaces/FitZone/FitZone-main/requirements.txt
 From the repository root:
 
 ```powershell
-python FitZone-main/FitZone/gym_run_page.py
+python gym_run_page.py
 ```
 
 The application will:
@@ -137,7 +136,7 @@ The application will:
 
 SQLite is used for local, persistent storage. The database is initialised by `gym_setup_database.py` and populated with sample data by `gym_setup_sample_data.py`.
 
-Delete `FitZone/FitZone.db` only if you want to reset all accounts and application data. The database will be recreated the next time the application starts.
+Delete `FitZone.db` only if you want to reset all accounts and application data. The database will be recreated the next time the application starts.
 
 ## Development notes
 
